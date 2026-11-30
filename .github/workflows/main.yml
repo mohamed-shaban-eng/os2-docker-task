@@ -14,7 +14,7 @@ jobs:
         run: docker login --username ${{ secrets.DOCKERHUB_USERNAME }} --password ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: "building image"
-        run: docker build -t ${{ secrets.DOCKER_USERNAME }}/os2-app .
+        run: docker build -t ${{ secrets.DOCKERHUB_USERNAME }}/os2-app .
 
       - name: "push to dockerhub"
-        run: docker push ${{ secrets.DOCKER_USERNAME }}/os2-app
+        run: docker push ${{ secrets.DOCKERHUB_USERNAME }}/os2-app
